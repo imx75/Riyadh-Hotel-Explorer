@@ -1,0 +1,11 @@
+ .stApp {background-color:#09182c; background-size:cover; background-position:center; background-attachment:fixed;}
+[data-testid="stHeader"] {background:transparent;}
+.hero {text-align:center; color:#fff; font-family:Georgia,serif; font-size:3rem;}
+.subtitle {text-align:center; color:#e8d2a7; font-style:italic; margin-bottom:2rem;}
+[data-testid="stVerticalBlockBorderWrapper"] {background:rgba(9,24,44,.97); border:1px solid #c6a675; border-radius:18px; padding:1rem;}
+.stButton button {width:100%; color:#09182c; background:#c6a675;}
+[data-testid="stColumn"] {
+    background-color: rgba(5, 12, 25, 0.45) !important;
+    border-radius: 18px;
+    padding: 20px;
+}
