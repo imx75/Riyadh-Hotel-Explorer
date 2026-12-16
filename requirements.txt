@@ -1,5 +1,5 @@
 streamlit
 pandas
-numpy==1.26.3
-pyarrow==17.0.0
+numpy
+pyarrow
 scikit-learn
